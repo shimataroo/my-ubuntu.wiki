@@ -9,6 +9,7 @@ zshrc =>
 
 #### アプリケーション
 [docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04-ja)  
+[docker](https://insilico-notebook.com/docker-run-without-sudo/)
 [mozc](https://qiita.com/kanon700/items/7724a13e96bddedf93db)
 
 #### その他
